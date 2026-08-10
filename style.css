@@ -1,0 +1,145 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: white;
+    scroll-behavior: smooth;
+    
+}
+
+#wrapper{
+    height: 100vh;
+    overflow-x: hidden;
+    overflow-y: auto;
+    perspective: 10px;
+}
+
+#container{
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    z-index: -1;
+    transform-style: preserve-3d;
+
+}
+.back{
+    background-image: url("images/back.jpg");
+  background-size: cover;
+  image-rendering: crisp-edges;
+  backface-visibility: hidden;
+    position: absolute;
+    height: 100%;
+    width:100%;
+    z-index: -1;
+    object-fit: cover;
+
+}
+.back{
+    transform: translateZ(-20px) scale(4);
+}
+.for{
+     background-image: url("images/front.png");
+  background-size: cover;
+    position: absolute;
+    height: 100%;
+    width:100%;
+    z-index: -1;
+    object-fit: cover;
+}
+.for{
+    transform: translateZ(-10px) scale(2);
+}
+.heading{
+    position: absolute;
+    top:5rem;
+    left:60%;
+    transform: translate(-5%);
+    font-weight: 900;
+    font-size: 6rem;
+    letter-spacing: 4px;
+    text-shadow: 0 0 10px rgb(0, 0, 0, 0.3);
+
+}
+
+section{
+    background-color: black;
+    padding:2rem 0;
+    width: 100%;
+}
+.sec{
+
+    font-size: 1.2rem;
+    padding: 0 5rem;
+    margin: 2rem 0;
+    text-align: justify;
+
+}
+
+
+.mh{
+    font-size: 5rem;
+    padding: 0 10rem;
+}
+.sechead{
+    position: absolute;
+    background-color: white;
+    color: black;
+    font-size: 3.5rem;
+    font-weight: 600;
+    padding: 0.5rem 2.5rem;
+    top: 50%;
+    left: 20%;
+    transform: translate(-50%);
+}
+.bg {
+    position: relative;
+    width: 100%;
+    background-attachment: fixed;
+    background-position: center;
+    background-size: cover;
+    min-height: 500px;
+}
+.bg1 {
+    background-image: url(images/sun.jpg);
+}
+.bg2 {
+    background-image: url(images/mercury.png);
+}
+.bg3 {
+    background-image: url(images/venus.jpg);
+}
+.bg4 {
+    background-image: url(images/earth.webp);
+}
+.bg5 {
+    background-image: url(images/mars.jpg);
+}
+.bg6 {
+    background-image: url(images/jupiter.jpg);
+}
+.bg7 {
+    background-image: url(images/saturn.jpg);
+}
+.bg8 {
+    background-image: url(images/neptune.jpg);
+}
+.bg9 {
+    background-image: url(images/urenus.jpg);
+}
+.bg10 {
+    background-image: url(images/moon.jpg);
+}
+.bg11 {
+    background-image: url(images/pluto.jpg);
+}
+.bg12 {
+    background-image: url(images/astroid.jpg);
+}
+.bg13 {
+    background-image: url(images/kuiper.jpg);
+}
+.bg14 {
+    background-image: url(images/oort.jpg);
+}
